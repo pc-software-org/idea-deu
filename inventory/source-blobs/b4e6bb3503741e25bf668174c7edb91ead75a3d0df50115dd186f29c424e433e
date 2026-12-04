@@ -1,0 +1,11 @@
+html.render.title=HTML document
+html.render.loading=Loading the HTML preview…
+html.render.failed=Cannot load the HTML preview.
+html.render.more=More
+html.render.open.editor=Open in Editor Tab
+html.render.fence.show.preview=Show Preview
+html.render.fence.show.code=Show HTML Code
+html.render.visualization.title=Visualization
+html.preview.editor.name=HTML Preview
+html.preview.pane.name=Preview
+html.preview.file.link.no.session=This tab cannot open the file. Open the page from the chat again.

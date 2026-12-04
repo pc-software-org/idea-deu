@@ -1,11 +1,11 @@
 {
-  "archive": "idea-2026.3.0.1.win.zip",
-  "version": "2026.3.0.1",
-  "build_number": "263.7307.353",
+  "archive": "idea-2026.3.1.win.zip",
+  "version": "2026.3.1",
+  "build_number": "263.8311.190",
   "product_code": "IU",
-  "sha256": "8c44f8f179f5b5974fd4f597f45ae1cc648a0ee52020ae48a2a8b82b4ace1f1e",
+  "sha256": "ec31ab5adb4007f945dd85b9de7b994fc1226e5f67e55fc7a3e1fa2dc5cf7a87",
   "since_build": "263",
   "until_build": "263.*",
   "plugin_id": "org.pc-software.idea-deu",
-  "plugin_version": "2026.3.0.1.1"
+  "plugin_version": "2026.3.1.1"
 }
