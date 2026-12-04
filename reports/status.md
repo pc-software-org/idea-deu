@@ -268,7 +268,7 @@
   - `f9ac1bbee7720966931dec1f377011c45d1876268b9641d5eb7a6a29230e1fb5`: source_changed, build=263.8311.190, context={&quot;bundle&quot;:&quot;AgentThreadsBundle&quot;,&quot;container&quot;:&quot;plugins/air-plugin/lib/modules/intellij.air.shared.session.jar&quot;,&quot;key&quot;:&quot;toolwindow.activity.action.attention.tooltip&quot;,&quot;path&quot;:&quot;messages/AgentThreadsBundle.properties&quot;}
 - Workflow state: `complete`
 - Generated: present=True, valid=True (`generated/plugin`)
-- Package: present=True, valid=True, sha256=`d720fcc7ed0c929592287425a73d344b9061db00302b0238f4735e9b27f101e0`, size=2909604 (`dist/idea-deu.zip`)
+- Package: present=True, valid=True, sha256=`cfbfd6f121e3a706c59320caab2e7b90c5b5a62c181c24fc965b946c22611d51`, size=2909605 (`dist/idea-deu.zip`)
 
 Next command:
 
