@@ -15,9 +15,9 @@
 
 | Status | Count |
 |---|---:|
-| open | 398 |
+| open | 0 |
 | translated | 0 |
-| technically_reviewed | 78525 |
+| technically_reviewed | 78923 |
 | linguistically_reviewed | 0 |
 
 ## Exclusions
@@ -36,17 +36,17 @@
 ## Findings and collisions
 
 - Blocking findings: 0
-- Warning findings: 401
+- Warning findings: 405
 - Collisions: 1 (0 unresolved)
 
 | Finding code | Count |
 |---|---:|
-| length_ratio | 401 |
+| length_ratio | 405 |
 
 ## Workflow
 
-- Last completed batch: 55
-- Current batch: translations/batches/56-009b21f8adfc.jsonl
+- Last completed batch: 56
+- Current batch: none
 - Stale units: 216
   - removed_from_source: 165
   - source_changed: 51
@@ -266,10 +266,10 @@
   - `f0cb69182e2d1f292f4b61a897419175f45b0436b7dda25c370f4c411101eb0a`: source_changed, build=263.8311.190, context={&quot;bundle&quot;:&quot;GitLabBundle&quot;,&quot;container&quot;:&quot;plugins/vcs-gitlab/lib/modules/intellij.vcs.gitlab.backend.jar&quot;,&quot;key&quot;:&quot;merge.request.diff.empty.patch.warning&quot;,&quot;path&quot;:&quot;messages/GitLabBundle.properties&quot;}
   - `f5e2004c66df6a031f3dceb7a75d1b1b0f39925d8b654f52533569ec8a9eb4d5`: source_changed, build=263.8311.190, context={&quot;bundle&quot;:&quot;AgentThreadsBundle&quot;,&quot;container&quot;:&quot;plugins/air-plugin/lib/modules/intellij.air.shared.session.jar&quot;,&quot;key&quot;:&quot;settings.air.compact.new.session.button.description&quot;,&quot;path&quot;:&quot;messages/AgentThreadsBundle.properties&quot;}
   - `f9ac1bbee7720966931dec1f377011c45d1876268b9641d5eb7a6a29230e1fb5`: source_changed, build=263.8311.190, context={&quot;bundle&quot;:&quot;AgentThreadsBundle&quot;,&quot;container&quot;:&quot;plugins/air-plugin/lib/modules/intellij.air.shared.session.jar&quot;,&quot;key&quot;:&quot;toolwindow.activity.action.attention.tooltip&quot;,&quot;path&quot;:&quot;messages/AgentThreadsBundle.properties&quot;}
-- Workflow state: `translate`
-- Generated: present=True, valid=False (`generated/plugin`)
-- Package: present=True, valid=False, sha256=`d700a3a2d0780dd25a4ba45a2cbaae446572a5f48260352d40aa00491a5ad669`, size=2904784 (`dist/idea-deu.zip`)
+- Workflow state: `complete`
+- Generated: present=True, valid=True (`generated/plugin`)
+- Package: present=True, valid=True, sha256=`d720fcc7ed0c929592287425a73d344b9061db00302b0238f4735e9b27f101e0`, size=2909604 (`dist/idea-deu.zip`)
 
 Next command:
 
-`python -m scripts.idea_deu import-batch translations/batches/56-009b21f8adfc.jsonl`
+`python -m scripts.idea_deu status`
