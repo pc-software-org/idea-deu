@@ -1,0 +1,10 @@
+inspection.constant.condition.always.true=Condition is always true
+inspection.constant.condition.always.false=Condition is always false
+inspection.null.dereference=Value may be null
+inspection.unreachable.code=Unreachable code
+inspection.constant.parameter=Parameter always has the same value: {0}
+inspection.constant.function.result=Function always returns the same value: {0}
+inspection.unused.value=Assigned value is never read
+inspection.unused.variable=Unused variable
+inspection.variable.not.read=Variable is never read
+inspection.unused.parameter=Unused parameter

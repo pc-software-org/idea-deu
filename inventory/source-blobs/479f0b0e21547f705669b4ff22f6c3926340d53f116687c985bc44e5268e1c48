@@ -1,0 +1,3 @@
+# those two below ARE used. do not remove
+tool.description.get_chrome_connect_cli=Gives the path to `chrome-devtools`, which the IDE bundles.
+tool.description.prepare_chrome_auto_connect=Lists the possible user data directories of Chromium-based browsers, to connect chrome-devtools to the browser of the user.

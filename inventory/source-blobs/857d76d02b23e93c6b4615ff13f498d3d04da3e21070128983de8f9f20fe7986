@@ -1,0 +1,50 @@
+notification.group.ij.light.backend.deployment=IDE Backend Deployment
+
+deployment.progress.title=IDE Backend Deployment
+deployment.progress.preparing=Preparing remote environment\u2026
+deployment.progress.awaiting.decision=Waiting for a decision in the IDE being launched\u2026
+deployment.progress.deploying=Deploying IDE backend\u2026
+deployment.progress.waiting.for.backend=Waiting for the IDE backend\u2026
+deployment.progress.failed=IDE backend deployment failed
+deployment.editor.banner.failed=IDE backend deployment failed. Some IDE features remain unavailable.
+
+deployment.state.applying.patches=Applying patches\u2026
+deployment.state.cancelling=Cancelling\u2026
+deployment.state.configuring=Configuring IDE backend\u2026
+deployment.state.downloading=Downloading IDE backend\u2026
+deployment.state.installing=Installing IDE backend\u2026
+deployment.state.restarting=Restarting IDE backend\u2026
+deployment.state.uninstalling=Uninstalling IDE backend\u2026
+deployment.state.unpacking=Unpacking IDE backend\u2026
+deployment.state.verifying=Verifying IDE backend\u2026
+
+deployment.ask.title=Remote Development Launch
+deployment.ask.option.update=Update
+deployment.ask.option.stop.and.update=Stop and Update
+deployment.ask.option.use.remote=Use Remote
+deployment.ask.option.install.new=Install New
+deployment.ask.ide.outdated.title=Backend IDE Version Is Outdated
+deployment.ask.update.running.or.install.new.version.message=To continue, update the running {0} to version {1} or install a new version
+deployment.ask.update.running.message=To continue, update the running {0} to version {1}
+deployment.ask.update.or.install.new.version.message=To continue, update {0} to version {1} or install a new version
+deployment.ask.update.or.not.message=Remote {0} {1} is older than local build {2}
+deployment.ask.update.blocked.by.ide.message=Backend Update Is Blocked
+deployment.ask.update.blocked.by.processes.message=The backend update is blocked by the following processes:
+deployment.ask.update.pid.header=PID
+deployment.ask.update.executable.header=Executable
+deployment.ask.update.unknown.process.name=<unknown>
+deployment.ask.update.blocked.by.ide.confirmation.message=IDE running on the backend blocks the update. Is it OK to stop it?
+deployment.ask.update.blocked.by.ide.button=Stop
+deployment.ask.update.blocked.by.processes.confirmation.message=Do you want to stop them?
+deployment.stop.process.failure.message=Failed to stop backend processes before updating
+deployment.stop.process.specific.failure.message=Failed to stop backend processes (PIDs: {0}) before updating
+
+deployment.progress.retry=Retry
+
+deployment.state.uploading=Uploading the backend archive
+
+backend.readiness.timed.out=The remote IDE did not become ready within {0} seconds. Check the remote IDE logs.
+backend.readiness.process.exited=The remote IDE process exited before it became ready. Check the remote IDE logs.
+backend.readiness.status.stream.closed=The status stream closed before the remote IDE became ready. Check the connection to the remote agent.
+deployment.installed.not.found=The selected IDE installation is no longer available. Refresh the installed IDE list.
+deployment.installed.blocked=Another IDE of the same major version is running. Stop it before you launch the selected IDE.

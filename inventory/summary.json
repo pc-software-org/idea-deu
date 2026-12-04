@@ -5,11 +5,11 @@
   },
   "counts": {
     "collisions": 1,
-    "exclusions": 665411,
-    "resources": 4087,
-    "source_blob_bytes": 7290815,
-    "source_blobs": 4033,
-    "translation_units": 78734,
+    "exclusions": 668498,
+    "resources": 4091,
+    "source_blob_bytes": 7307641,
+    "source_blobs": 4037,
+    "translation_units": 78923,
     "unresolved_collisions": 0
   },
   "exclusion_reasons": {
@@ -18,41 +18,41 @@
     "directory": 2266,
     "localized": 649,
     "nested_archive": 41,
-    "not_in_translation_reference": 884,
-    "not_jar": 1659,
-    "unsupported_resource": 659891
+    "not_in_translation_reference": 886,
+    "not_jar": 2048,
+    "unsupported_resource": 662587
   },
   "reference_coverage": {
-    "candidate_paths": 4824,
-    "candidate_paths_in_reference": 4082,
-    "candidate_paths_not_in_reference": 742,
+    "candidate_paths": 4830,
+    "candidate_paths_in_reference": 4086,
+    "candidate_paths_not_in_reference": 744,
     "not_present_by_type": {
       "file_template": 340,
-      "inspection_description": 1711,
+      "inspection_description": 1724,
       "intention_description": 524,
       "postfix_template": 190,
-      "properties": 1052
+      "properties": 1053
     },
-    "reference_paths": 7899,
-    "reference_paths_not_present_in_idea": 3817,
+    "reference_paths": 7917,
+    "reference_paths_not_present_in_idea": 3831,
     "suspicious_missing_candidate_paths": 0
   },
   "resource_types": {
     "file_template": 230,
-    "inspection_description": 2372,
+    "inspection_description": 2375,
     "intention_description": 718,
     "postfix_template": 132,
-    "properties": 631,
+    "properties": 632,
     "tip": 4
   },
   "schema_version": 1,
   "source": {
-    "archive": "idea-2026.3.0.1.win.zip",
-    "build_number": "263.7307.353",
+    "archive": "idea-2026.3.1.win.zip",
+    "build_number": "263.8311.190",
     "product_code": "IU",
-    "sha256": "8c44f8f179f5b5974fd4f597f45ae1cc648a0ee52020ae48a2a8b82b4ace1f1e",
+    "sha256": "ec31ab5adb4007f945dd85b9de7b994fc1226e5f67e55fc7a3e1fa2dc5cf7a87",
     "since_build": "263",
     "until_build": "263.*",
-    "version": "2026.3.0.1"
+    "version": "2026.3.1"
   }
 }

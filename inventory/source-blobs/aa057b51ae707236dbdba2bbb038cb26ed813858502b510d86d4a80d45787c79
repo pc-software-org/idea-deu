@@ -1,0 +1,7 @@
+<html>
+<body>
+Reports an entry in <code>@ApplicationModule(allowedDependencies = ...)</code> that is empty, is malformed,
+or has no corresponding module or named interface.
+<p>Also reports an entry in <code>@Modulithic(sharedModules = ...)</code> that is empty or has no module with this id.</p>
+</body>
+</html>

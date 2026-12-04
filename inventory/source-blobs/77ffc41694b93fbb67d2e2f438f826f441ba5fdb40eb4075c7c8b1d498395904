@@ -1,0 +1,11 @@
+folder.confirm.markDone=Mark this session group and all its sessions as done?
+folder.confirm.delete=Delete this session group? Its sessions are not marked as done.
+folder.confirm.title=Confirm Session Group Change
+folder.confirm.declined=Session folder operation ''{0}'' was not confirmed.
+tool.folder.description=Operate on session folders for this runtime. Operations: getCurrent, listFolders, listThreads, listProjectThreads, createAndAssign, assignCurrentThread, unassignCurrentThread, moveThreadToFolder, removeThreadFromFolder, rename, setMetadata, deleteMetadata, markDone, delete. The markDone and delete operations require interactive confirmation.
+argument.operation=One supported operation name.
+argument.arguments=The operation arguments.
+folder.arguments.invalid=Session folder arguments must be a JSON object
+folder.caller.missing=The session-folder MCP call is not bound to an Air launch
+folder.caller.invalid=The Air launch token is no longer valid
+folder.access.denied=This Air runtime is not authorized for session-folder controls
