@@ -15,9 +15,9 @@
 
 | Status | Count |
 |---|---:|
-| open | 2484 |
+| open | 0 |
 | translated | 0 |
-| technically_reviewed | 78333 |
+| technically_reviewed | 80817 |
 | linguistically_reviewed | 0 |
 
 ## Exclusions
@@ -36,16 +36,16 @@
 ## Findings and collisions
 
 - Blocking findings: 0
-- Warning findings: 400
+- Warning findings: 418
 - Collisions: 1 (0 unresolved)
 
 | Finding code | Count |
 |---|---:|
-| length_ratio | 400 |
+| length_ratio | 418 |
 
 ## Workflow
 
-- Last completed batch: 56
+- Last completed batch: 59
 - Current batch: none
 - Stale units: 829
   - removed_from_source: 472
@@ -879,10 +879,10 @@
   - `fde7f8a83843b8c0f8bfd60bd85939a95940eb014ff2efb9b93ed1c560a997c0`: source_changed, build=263.9005.84, context={&quot;bundle&quot;:&quot;AgentVcsCommitBundle&quot;,&quot;container&quot;:&quot;plugins/air-plugin/lib/modules/intellij.air.vcs.commit.jar&quot;,&quot;key&quot;:&quot;generation.error.manual.agent.unavailable&quot;,&quot;path&quot;:&quot;messages/AgentVcsCommitBundle.properties&quot;}
   - `fe77ac88c72acf6ceaeaaa890ee8d968e91177c853e88751a537c01c183022af`: source_changed, build=263.9005.84, context={&quot;bundle&quot;:&quot;ThreadGuiImageBundle&quot;,&quot;container&quot;:&quot;plugins/air-plugin/lib/modules/intellij.air.frontend.session.view.gui.image.jar&quot;,&quot;key&quot;:&quot;image.zoom.out&quot;,&quot;path&quot;:&quot;messages/ThreadGuiImageBundle.properties&quot;}
   - `feb6e1d953e42f3e688a2ed69ca5c5320c0ecd38a15636606e93f87ea18b01b6`: source_changed, build=263.9005.84, context={&quot;bundle&quot;:&quot;ActionsBundle&quot;,&quot;container&quot;:&quot;lib/intellij.platform.resources.en.jar&quot;,&quot;key&quot;:&quot;action.WebBrowser.text&quot;,&quot;path&quot;:&quot;messages/ActionsBundle.properties&quot;}
-- Workflow state: `translate`
+- Workflow state: `generate`
 - Generated: present=True, valid=False (`generated/plugin`)
 - Package: present=True, valid=False, sha256=`cfbfd6f121e3a706c59320caab2e7b90c5b5a62c181c24fc965b946c22611d51`, size=2909605 (`dist/idea-deu.zip`)
 
 Next command:
 
-`python -m scripts.idea_deu next-batch --limit 100`
+`python -m scripts.idea_deu generate`
