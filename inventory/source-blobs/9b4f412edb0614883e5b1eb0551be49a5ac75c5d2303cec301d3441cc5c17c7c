@@ -1,0 +1,54 @@
+generate.kmp.project=Generate a <b>Kotlin Multiplatform</b> project.
+presentable.name.kmp.wizard=Kotlin Multiplatform
+kmp.wizard.notification.group=Kotlin Multiplatform Wizard
+kmp.wizard.notification.unsupported.dsl.title=Selected unsupported Gradle DSL
+kmp.wizard.notification.unsupported.dsl.message=Groovy Gradle DSL is not supported by the Kotlin Multiplatform Wizard, and the generated project uses Kotlin Gradle DSL.
+kmp.wizard.failed.to.generate.project=Failed to generate Kotlin Multiplatform project. Please check your internet connection and access to <a href="https://{0}">{0}</a>.
+kmp.wizard.failed.to.generate.project.incompatible.android.sdk=Failed to generate the Kotlin Multiplatform project. Specified minimum Android SDK version ({0}) is not supported.\nThe supported Android SDK version range is from API {1} to {2}.\nPlease update your project's minimum SDK version to fall within this range.
+kmp.wizard.failed.to.get.server.config=Failed to connect to Kotlin Multiplatform project generator. Please check your internet connection and access to <a href="https://{0}">{0}</a>.
+kmp.wizard.failed.to.generate.project.delete.failed=Failed to generate Kotlin Multiplatform project. Please check your access to the project directory.
+kmp.wizard.failed.to.generate.project.validation.failed=Unable to create Kotlin Multiplatform project due to invalid input data. {0}.
+kmp.wizard.go.to.template.gallery.href=For a list of sample projects, see <a href="{0}">Template\\&nbsp;Gallery</a>
+kmp.wizard.go.to.template.gallery=For a list of sample projects, see Template Gallery
+kmp.wizard.klibs.advertisement.href=Discover KMP libraries on <a href="{0}">klibs.io</a>
+kmp.wizard.klibs.advertisement=Discover KMP libraries on klibs.io
+kmp.wizard.build.system.title=Build system
+kmp.wizard.build.system.gradle=Gradle
+kmp.wizard.build.system.kotlin=Kotlin Toolchain
+kmp.wizard.build.system.comment=Gradle \u2014 Flexible and backed by a mature plugin ecosystem<br/>Kotlin Toolchain \u2014 Easy to use, declarative, and AI-friendly
+kmp.wizard.install.kmp.plugin=Install Kotlin Multiplatform plugin
+kmp.wizard.install.kmp.plugin.prefix=Install
+kmp.wizard.install.kmp.plugin.link=Kotlin Multiplatform plugin
+kmp.wizard.install.kmp.plugin.comment=Run, debug, and test Android and iOS apps
+kmp.wizard.enable.kmp.plugin=Enable Kotlin Multiplatform plugin
+kmp.wizard.enable.kmp.plugin.prefix=Enable
+kmp.wizard.plugin.not.installed.title=Kotlin Multiplatform plugin is not installed
+kmp.wizard.plugin.not.enabled.title=Kotlin Multiplatform plugin is not enabled
+kmp.wizard.plugin.not.available.content=The project opens without Kotlin Multiplatform support. Install or enable the plugin in the Plugins settings.
+kmp.wizard.plugin.open.settings=Open plugin settings
+kmp.wizard.restart.and.open.project=Restart and Open Project
+kmp.wizard.android=Android
+kmp.wizard.android.comment=With Compose Multiplatform UI framework based on Jetpack Compose
+kmp.wizard.ios=iOS
+kmp.wizard.ios.ui.title=UI Implementation
+kmp.wizard.ios.comment=With Compose Multiplatform UI framework, or use SwiftUI
+kmp.wizard.ios.comment.static=With Compose Multiplatform UI framework, or SwiftUI (only available with Gradle)
+kmp.wizard.ui.comment.compose.only=With Compose Multiplatform UI framework
+kmp.wizard.ios.ui.share=Share UI
+kmp.wizard.ios.not.ui.share=Do not share UI
+kmp.wizard.desktop=Desktop
+kmp.wizard.desktop.comment=With Compose Multiplatform UI framework
+kmp.wizard.web=Web
+kmp.wizard.web.ui.title=UI Implementation
+kmp.wizard.web.comment.no.react=With Compose Multiplatform UI framework
+kmp.wizard.web.comment=With Compose Multiplatform UI framework, or use React
+kmp.wizard.web.comment.static=With Compose Multiplatform UI framework, or React (only available with Gradle)
+kmp.wizard.web.ui.share=Share UI
+kmp.wizard.web.not.ui.share=Do not share UI
+kmp.wizard.server=Server
+kmp.wizard.server.comment.href=With <a href="{0}">Ktor</a> framework
+kmp.wizard.server.comment=With Ktor framework
+kmp.wizard.include.tests=Include tests
+kmp.wizard.error.no.platforms.selected=Select at least one platform to generate a Kotlin Multiplatform project
+kmp.wizard.project.id.label=Project ID
+kmp.wizard.project.id.help=Uniquely identifies your project, usually starts with a reversed company domain name.

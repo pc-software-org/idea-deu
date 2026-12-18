@@ -1,0 +1,10 @@
+apply.merge.title=Apply Locally: Files Changed Here and in the Result
+apply.merge.description=You and the session both changed these files since the start of the session. Merge each one, or take one side.
+apply.merge.column.yours=Your Version
+apply.merge.column.theirs=Result of the Session
+apply.merge.window.title=Apply Locally: {0}
+apply.merge.left=Your version
+apply.merge.base=At the start of the session
+apply.merge.right=Result of the session
+apply.merge.error.no.conflict=Apply Locally has no conflict of {0}
+apply.merge.error.unsaved.document=The conflict of {0} is in an unsaved document

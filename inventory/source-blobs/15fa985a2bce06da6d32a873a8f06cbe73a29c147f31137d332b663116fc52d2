@@ -1,0 +1,5 @@
+notification.group.build.reload=Air sandbox: build changes not loaded
+build.reload.held.title=The build changes are not loaded
+build.reload.held.text=Apply Locally wrote build files of a sandbox result: {0}. The IDE runs no build script of them until you load the build changes.
+build.reload.held.more={0} and {1,choice,1#1 more file|1<{1} more files}
+build.reload.load=Load the build changes

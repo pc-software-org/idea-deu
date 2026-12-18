@@ -1,0 +1,58 @@
+build.konan.for=Building Kotlin artifacts for {0}
+
+konan.cleanup.size.mb={0,number,integer} MB
+
+konan.cleanup.notification.title=Unused Kotlin/Native distributions exceed the configured threshold
+konan.cleanup.notification.content=The Kotlin/Native compiler distributions that no open project uses are above the {0} MB notification threshold. Review them to free disk space.
+konan.cleanup.notification.group=Cache cleanup
+konan.cleanup.notification.action.review=Review and clean up\u2026
+konan.cleanup.notification.action.configure=Settings\u2026
+konan.cleanup.notification.action.dont.show=Don\u2019t show again
+konan.cleanup.notification.done.title=Kotlin/Native cleanup finished
+konan.cleanup.notification.done.content=Freed {0}.
+konan.cleanup.notification.done.partial.content=Freed {0}. {1} item(s) could not be removed. See the log for details.
+konan.cleanup.notification.done.missing.content=The Kotlin/Native compiler files location no longer exists. Nothing was removed.
+
+konan.cleanup.progress.scanning=Analyzing Kotlin/Native Compiler Files\u2026
+konan.cleanup.progress.deleting=Removing Kotlin/Native compiler files\u2026
+konan.cleanup.progress.deleting.item=Removing {0}\u2026
+
+konan.cleanup.nothing.found.title=Nothing to Clean Up
+konan.cleanup.nothing.found.message=No Kotlin/Native compiler distributions were found on this machine.
+
+konan.cleanup.in.progress.title=Cleanup in Progress
+konan.cleanup.in.progress.message=Kotlin/Native compiler files are being removed. Try again when the cleanup is finished.
+
+konan.cleanup.strategy.keep.in.use=Remove all unused
+konan.cleanup.strategy.keep.latest=Remove unused except latest
+konan.cleanup.strategy.keep.recent=Remove stale unused
+
+konan.cleanup.detailed.title=Kotlin/Native Compiler Distributions
+konan.cleanup.detailed.header=Installed under {0}
+konan.cleanup.detailed.empty=No Kotlin/Native distributions found
+konan.cleanup.detailed.footer.empty=Select the distributions you want to remove.
+konan.cleanup.detailed.footer.distributions={0} distribution(s) selected: {1}
+konan.cleanup.detailed.footer.toolchains={0} shared toolchain(s) that nothing else needs: {1}
+konan.cleanup.detailed.ok=Remove ({0})
+konan.cleanup.detailed.ok.empty=Remove
+konan.cleanup.column.version=Version
+konan.cleanup.column.host=Host
+konan.cleanup.column.size=Size
+konan.cleanup.column.last.modified=Last Modified
+konan.cleanup.column.status=Status
+konan.cleanup.status.in.use=In use
+konan.cleanup.status.latest=Latest
+konan.cleanup.status.incomplete=Incomplete
+konan.cleanup.status.unused=Unused
+
+cache.cleanup.settings.display.name=Cache Cleanup
+
+konan.cleanup.settings.display.name=Kotlin/Native Compiler
+konan.cleanup.settings.location=Compiler files location:
+konan.cleanup.settings.usage=Currently {0} in {1} installed distributions.
+konan.cleanup.settings.usage.unknown=Open the cleanup dialog to measure the current disk usage.
+konan.cleanup.settings.usage.in.progress=Removing Kotlin/Native compiler files\u2026
+konan.cleanup.settings.enable.notification=Notify when unused Kotlin/Native distributions grow too large
+konan.cleanup.settings.threshold=Notify above:
+konan.cleanup.settings.threshold.unit=MB
+konan.cleanup.settings.open.dialog=Review Installed Distributions\u2026

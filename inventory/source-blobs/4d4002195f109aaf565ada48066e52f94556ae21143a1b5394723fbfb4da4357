@@ -1,0 +1,6 @@
+consent.right.data.sessions=The app reads the agent sessions of the IDE: their titles, states and questions.
+consent.right.ide.sessions=The process of the app runs air-ide commands that read the sessions of every project of the IDE and open a session.
+consent.right.data.archive=The pages of the app archive a session that is done.
+consent.right.ide.archive=The process of the app runs air-ide commands that archive a session that is done.
+consent.right.ide.start=The process of the app runs air-ide commands that start an agent session in this project.
+consent.right.other=The app asks for the right {0}.

@@ -1,0 +1,7 @@
+action.Merge.AgentResolveConflicts.text=Resolve with Agent
+action.Merge.AgentResolveConflicts.description=Open an Air session to resolve merge conflicts
+merge.agent.resolve.no.agents=No agent is available. Open the Agents page to add one.
+merge.agent.resolve.launch.failed.title=Could Not Resolve Conflicts with Agent
+merge.agent.resolve.launch.failed.prepare=Air could not prepare the merge conflicts for the agent
+merge.agent.resolve.launch.failed.unsupported=These conflicts cannot be resolved by an agent. Resolve them manually.
+merge.agent.resolve.launch.failed.generic=Could not start agent merge resolution

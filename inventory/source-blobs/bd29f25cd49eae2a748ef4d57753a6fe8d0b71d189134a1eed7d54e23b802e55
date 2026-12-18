@@ -1,0 +1,10 @@
+action.Air.AirControl.text=Air Control
+action.Air.AirControl.description=Open the Air Control board of this project in an editor tab
+air.control.board.filetype.name=Air Control
+air.control.board.editor.name=Air Control
+air.control.board.tab.name=Air Control
+air.control.board.loading=Looking for the Air Control server…
+air.control.board.stopped=The Air Control server is not running. Start it with air-control start, then run the Air Control action again.
+air.control.board.no.launcher=The IDE cannot run air-control. Put air-control on the PATH of the IDE, then run the Air Control action again.
+air.control.board.no.address=The IDE did not get the address of the Air Control server from air-control status. Run the Air Control action again.
+air.control.board.no.browser=This IDE cannot show web pages, because JCEF is not available. Open the Air Control board in a web browser.
