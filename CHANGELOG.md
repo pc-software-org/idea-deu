@@ -4,6 +4,11 @@ Der Abschnitt der jeweils gebauten `plugin_version` (aus `config/product.json`)
 wird zum „What's new"-Text auf dem JetBrains Marketplace. Nur `## <version>`-
 Überschriften und `-`-Aufzählungspunkte werden unterstützt.
 
+## 2026.3.2.1
+- Kompatibel mit IntelliJ IDEA 2026.3.2
+- 2484 neue und geänderte Oberflächentexte ins Deutsche übersetzt, vor allem in der KI-Agenten-Oberfläche (Sandboxes und MicroVMs, Workflows, Agenten-Threads, lokale Apps) sowie bei IDE-Richtlinien, IDE-Browser, JetBrains Feedback und dem Kotlin-Multiplatform-Assistenten
+- Begriffe vereinheitlicht (u. a. „Werkzeugfenster“, „Agentensitzung“, „IDE-Protokoll“)
+
 ## 2026.3.1.1
 - Kompatibel mit IntelliJ IDEA 2026.3.1
 - 398 neue und geänderte Oberflächentexte ins Deutsche übersetzt, vor allem in der KI-Agenten-Oberfläche (Sitzungsansicht, Daemon-Verbindung und -Bereitstellung, Agenten-Threads) sowie bei Keymaps, Git und Qodana
