@@ -1,0 +1,9 @@
+acp.auth.forwarding.failed=Air could not forward the sign-in callback. Check the remote connection and try again.
+acp.auth.device.code=Enter this code on the sign-in page: {0}
+acp.auth.login.command.failed=Could not sign in. The agent''s sign-in command ended with exit code {0}. Try signing in again.
+acp.auth.browser.request.missing=The agent did not open its sign-in page in time. This agent version may not support remote sign-in. Update the agent, or sign in on the remote machine.
+acp.auth.sandbox.whole.port=This agent cannot sign in from a sandbox. Its sign-in page would get the cookies of your browser. Use another sign-in method.
+acp.auth.port.in.use=Port {0,number,#} is in use on this computer. Close the program that uses it, then try again.
+acp.auth.port.waiting.title=The sign-in waits for its port
+acp.auth.port.waiting=Another sign-in uses port {0,number,#}. This one starts when it ends.
+notification.group.sign.in=Air sign-in

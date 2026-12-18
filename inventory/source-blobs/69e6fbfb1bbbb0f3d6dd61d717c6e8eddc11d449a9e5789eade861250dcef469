@@ -1,0 +1,10 @@
+terminal.project.missing=No open project has the directory ''{0}'' of this session
+terminal.cwd.invalid=The cwd ''{0}'' is not a directory
+terminal.text.hidden=The field ''{0}'' of the terminal request holds a control character, a line break or a format character. Give plain text on one line.
+terminal.open.failed=The terminal tab did not open
+terminal.cwd.outside=The cwd ''{0}'' is outside the directory ''{1}'' of this session
+terminal.text.long=The field ''{0}'' of the terminal request is longer than {1} characters
+terminal.command.spaces=The command of the terminal request holds two spaces in a row. Give single spaces.
+terminal.tab.default=Agent Terminal
+terminal.consent.header=The agent of this Air session asks to run a command in this terminal.
+terminal.consent.prompt=Press Enter alone to run it. Ctrl+C or any other input cancels:

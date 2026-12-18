@@ -1,0 +1,17 @@
+genui.swing.changes.title=Changes
+genui.swing.changes.refresh=Refresh
+genui.swing.changes.reading=Reading the changes…
+genui.swing.changes.cannot.read=Cannot read the changes
+genui.swing.changes.empty=No changes
+genui.swing.changes.header={0}  ·  {1,choice,1#1 file|1<{1} files}
+genui.swing.changes.header.left.out={0}  ·  {1,choice,1#1 file|1<{1} files}, showing the first {2}
+genui.swing.diff.before=Before
+genui.swing.diff.after=After
+genui.swing.editor.open=Open in Editor
+genui.swing.editor.read.only={0}  ·  read-only
+genui.swing.editor.no.file=No file {0} in the project
+genui.swing.editor.not.text={0} is not a text file
+genui.swing.table.previous=Previous
+genui.swing.table.next=Next
+genui.swing.table.empty=No rows
+genui.swing.table.page={0}–{1} of {2}

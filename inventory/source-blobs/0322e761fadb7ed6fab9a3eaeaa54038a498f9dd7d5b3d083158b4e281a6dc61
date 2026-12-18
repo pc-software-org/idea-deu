@@ -1,0 +1,102 @@
+# Tool window
+toolwindow.stripe.JetBrains_Feedback=JetBrains Feedback
+action.ActivateJetBrainsFeedbackToolWindow.text=JetBrains Feedback
+# Notification group display name (Settings | Notifications)
+notification.group.ijs=JetBrains Feedback
+# Tool window 3-dot menu actions and header Back-to-list
+action.refresh.text=Refresh
+action.refresh.description=Refresh Feedback tool window
+action.clear.cache.text=Clear Cache and Refresh
+action.clear.cache.description=Clears Feedback cache and refreshes the tool window
+notification.cache.cleared.title=JetBrains Feedback
+notification.cache.cleared.content=Feedback cache has been cleared.
+# Shared actions (notification balloon, survey card menu, balloon dropdown)
+action.open.in.browser=Open in browser
+action.mark.completed=Mark as completed
+action.remind.later=Remind me later
+action.hide=Hide
+action.back=Back
+# Notifications toggle (tool window 3-dot menu)
+settings.notifications.enable=Enable Notifications About New Surveys
+# Tool window empty/error states (whole-message HTML; {0} = mid / baseUrl)
+emptystate.unauthorized=<p class="dimmed">Cannot fetch the list of available surveys. Please contact us at surveys@jetbrains.com by providing the following ID: {0}</p>
+emptystate.http.error=<p class="dimmed">Cannot fetch the list of available surveys, please try again later.</p>
+emptystate.unavailable=<p class="dimmed">Cannot fetch the list of available surveys, please make sure <a href="{0}/ping">{0}/ping</a> is available from your network.</p>
+emptystate.no.surveys.line1=No active surveys for you at this moment.
+emptystate.no.surveys.line2=Use "Refresh" in tool window options to check for new surveys.
+emptystate.no.surveys.link.reports=Industry Reports
+emptystate.no.surveys.link.blog=Research Blog
+emptystate.survey.loading=Loading the survey, please wait…
+emptystate.survey.gone=This survey no longer accepts responses.
+# Tool window list banner while the event log triggers registry key is off ({0} = registry key)
+banner.event.log.triggers.disabled=Survey triggers based on IDE activity are turned off, so you may see fewer surveys here. To turn them back on, set {0} to true in the Registry.
+# Error notifications for failed backend calls
+error.submit.response=Error submitting survey response, please try again.
+error.update.response.status=Error updating the response status, please try again.
+error.submit.answers=Error submitting answers, please try again.
+# Survey view footer / navigation
+survey.back.to.list=Back to List
+survey.button.next=Next
+survey.button.submit=Submit
+survey.button.submit.close=Submit and Close
+survey.button.submit.more=Submit and See More Surveys
+survey.dropdown.more=More
+# Pill on staging survey cards
+survey.tag.staging=[Staging]
+# Consent text (consent.content has no <p> wrapper: each call site wraps it with its own styling)
+consent.content=By taking part in this survey, you agree to our <a href="https://www.jetbrains.com/legal/docs/terms/general-research-terms/">General Market Research Terms and Conditions</a>, agree to share <a href="metadataView">system information</a>, and agree that JetBrains may process the provided data using <a href="https://www.jetbrains.com/legal/docs/privacy/third-parties.html">third-party services</a> for this purpose in accordance with the <a href="https://www.jetbrains.com/legal/docs/privacy/privacy.html">JetBrains Privacy Notice</a> and the <a href="https://plugins.jetbrains.com/legal/terms-of-use">Marketplace Agreement</a>.
+consent.system.info.title=System Information
+consent.page.title=Before you start
+# Balloon terminal page
+balloon.terminal.title=Thank you for your feedback!
+balloon.terminal.body=<p class="dimmed sm">Join <a href="https://lp.jetbrains.com/research/jetbrains-tech-insights-lab/">JetBrains Tech Insights Lab</a> to participate in remote interviews, surveys, usability testing, and similar research activities, and shape the future of JetBrains products!</p>
+# CSAT question scale labels
+csat.label.dissatisfied=Very dissatisfied
+csat.label.neutral=Neutral
+csat.label.satisfied=Very satisfied
+# NPS question scale labels
+nps.label.notLikely=Not at all likely
+nps.label.extremelyLikely=Extremely likely
+# Open / Essay question PII warning
+question.open.pii.warning=Please avoid sharing names, email addresses, account identifiers, sensitive personal data, or information about other individuals here.
+# Accessibility (screen-reader contentDescription)
+accessibility.menu=Menu
+accessibility.close=Close
+accessibility.question.required={0}, required question
+# Labels for html text wrapper
+text.show.less=show less
+text.show.more=(show more)
+# Internal actions (Tools | Internal Actions | IJS); keys resolved by the platform from plugin.xml action ids
+group.IJS.text=IJS
+group.IJS.description=Internal actions for IntelliJ Surveys (IJS)
+action.com.intellij.srmi.ijs.ShowTestSurveyBalloon.text=IJS: Show CSAT Survey Balloon
+action.com.intellij.srmi.ijs.ShowTestSurveyBalloon.description=Shows a test CSAT survey as a notification balloon
+action.com.intellij.srmi.ijs.ShowTestNotification.text=IJS: Show Test Notification
+action.com.intellij.srmi.ijs.ShowTestNotification.description=Shows a regular IDE notification balloon for stacking tests
+action.com.intellij.srmi.ijs.ForceDisplayNextNotification.text=IJS: Force Display Next Notification
+action.com.intellij.srmi.ijs.ForceDisplayNextNotification.description=Forces the display of the next survey notification, bypassing delays and gates
+action.com.intellij.srmi.ijs.ShowMetadataInfoAction.text=IJS: Show Metadata Info
+action.com.intellij.srmi.ijs.ShowMetadataInfoAction.description=Shows a dialog with MetadataProvider data
+metadata.dialog.title=IJS Metadata Info
+action.com.intellij.srmi.ijs.WriteTestDataProperty.text=IJS: Write Test Data Property
+action.com.intellij.srmi.ijs.WriteTestDataProperty.description=Writes the sample ijs.data.technologies property (project level, or application level without a project) for {{data.*}} token verification
+action.com.intellij.srmi.ijs.RemoveTestDataProperty.text=IJS: Remove Test Data Property
+action.com.intellij.srmi.ijs.RemoveTestDataProperty.description=Removes the sample ijs.data.technologies property from both project and application levels
+action.com.intellij.srmi.ijs.ShowUiGallery.text=IJS: UI Gallery
+action.com.intellij.srmi.ijs.ShowUiGallery.description=Shows every plugin panel with mock data, for visual checks in all themes
+gallery.section.markup=Markup
+gallery.section.cards=Survey cards
+gallery.section.buttons=Green buttons
+gallery.section.questions=Question types
+gallery.section.page=Survey page
+gallery.section.balloon=Survey balloon
+gallery.section.toolwindow=Tool window list
+gallery.section.empty=Empty states
+gallery.section.consent=Consent page
+# Internal test/debug notifications
+notification.test.title=Test notification
+notification.test.content=This is a regular notification for stacking tests.
+notification.debug.title=IJS debug (notifications)
+notification.test.data.set.project=Set {0}="{1}" (project level)
+notification.test.data.set.application=Set {0}="{1}" (application level)
+notification.test.data.removed=Removed {0} (project and application levels)

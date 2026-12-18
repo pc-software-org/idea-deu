@@ -1,0 +1,76 @@
+notification.group.ij.light.backend.deployment=IDE Backend Deployment
+
+deployment.progress.title=IDE Backend Deployment
+deployment.progress.preparing=Preparing remote environment\u2026
+deployment.progress.awaiting.decision=Waiting for a decision in the IDE being launched\u2026
+deployment.progress.deploying=Deploying IDE backend\u2026
+deployment.progress.waiting.for.backend=Waiting for the IDE backend\u2026
+deployment.progress.failed=IDE backend deployment failed
+deployment.editor.banner.failed=IDE backend deployment failed. Some IDE features remain unavailable.
+
+deployment.state.applying.patches=Applying patches\u2026
+deployment.state.cancelling=Cancelling\u2026
+deployment.state.configuring=Configuring IDE backend\u2026
+deployment.state.downloading=Downloading IDE backend\u2026
+deployment.state.installing=Installing IDE backend\u2026
+deployment.state.restarting=Restarting IDE backend\u2026
+deployment.state.uninstalling=Uninstalling IDE backend\u2026
+deployment.state.unpacking=Unpacking IDE backend\u2026
+deployment.state.verifying=Verifying IDE backend\u2026
+
+deployment.ask.title=Remote Development Launch
+deployment.ask.option.update=Update
+deployment.ask.option.stop.and.update=Stop and Update
+deployment.ask.option.use.remote=Use Remote
+deployment.ask.option.install.new=Install New
+deployment.ask.ide.outdated.title=Backend IDE Version Is Outdated
+deployment.ask.update.running.or.install.new.version.message=To continue, update the running {0} to version {1} or install a new version
+deployment.ask.update.running.message=To continue, update the running {0} to version {1}
+deployment.ask.update.or.install.new.version.message=To continue, update {0} to version {1} or install a new version
+deployment.ask.update.or.not.message=Remote {0} {1} is older than local build {2}
+deployment.ask.update.blocked.by.ide.message=Backend Update Is Blocked
+deployment.ask.update.blocked.by.processes.message=The backend update is blocked by the following processes:
+deployment.ask.update.pid.header=PID
+deployment.ask.update.executable.header=Executable
+deployment.ask.update.unknown.process.name=<unknown>
+deployment.ask.update.blocked.by.ide.confirmation.message=IDE running on the backend blocks the update. Is it OK to stop it?
+deployment.ask.update.blocked.by.ide.button=Stop
+deployment.ask.update.blocked.by.processes.confirmation.message=Do you want to stop them?
+deployment.stop.process.failure.message=Failed to stop backend processes before updating
+deployment.stop.process.specific.failure.message=Failed to stop backend processes (PIDs: {0}) before updating
+
+deployment.progress.retry=Retry
+
+deployment.state.uploading=Uploading the backend archive
+
+backend.readiness.timed.out=The remote IDE did not become ready within {0} seconds. Check the remote IDE logs.
+backend.readiness.status.stream.closed=The status stream closed before the remote IDE became ready. Check the connection to the remote agent.
+deployment.installed.not.found=The selected IDE installation is no longer available. Refresh the installed IDE list.
+deployment.installed.blocked=Another IDE of the same major version is running. Stop it before you launch the selected IDE.
+
+ssh.remdev.launch.cause.architecture.mismatch=The archive contains an IDE for the {0} CPU architecture. The host uses {1}. Select an archive for {1}.
+ssh.remdev.launch.cause.not.enough.disk.space=The host has {0} of free disk space, and the installation needs {1}. Free disk space on the host, then try again.
+ssh.remdev.launch.cause.not.enough.disk.space.in.path=The host has {0} of free disk space in {2}, and the installation needs {1}. Free disk space on the host, then try again.
+ssh.remdev.launch.cause.download.failed=The host could not download the IDE. Check the internet connection and the proxy settings of the host.
+ssh.remdev.launch.cause.verification.failed=The downloaded IDE archive failed its checksum verification. Try again. If the problem persists, check the proxy and the antivirus of the host.
+ssh.remdev.launch.cause.no.installation.directory=The host cannot select an installation directory for the IDE. Check that the home directory of the user is writable.
+ssh.remdev.launch.cause.cannot.write.files=The host cannot write the files of the IDE to {0}. Check the permissions of this directory.
+ssh.remdev.launch.cause.cannot.remove.files=The host cannot remove the files of the previous installation from {0}. Check the permissions of this path, and that no process uses it.
+ssh.remdev.launch.cause.extraction.failed=Couldn’t extract the IDE archive. Make sure it’s valid and supported, and that the host has enough free disk space.
+ssh.remdev.launch.cause.extraction.failed.disk.full=Not enough disk space on the host to extract the IDE. Only {0} was free before the extraction. Free up more disk space and try again.
+ssh.remdev.launch.cause.extraction.failed.disk.full.size=Not enough disk space on the host to extract the IDE. The IDE needs at least {0} of disk space, but only {1} was free. Free up at least {2} and try again.
+ssh.remdev.launch.cause.temporary.directory.failed=The host cannot create a temporary directory. Check the free disk space and the permissions of the temporary directory of the host.
+ssh.remdev.launch.cause.build.not.found=Build {1} of {0} is not available.
+ssh.remdev.launch.cause.unsupported.archive.version=The archive contains IDE version {0}. In-IDE Remote Development requires version {1} or later. Select a newer archive.
+ssh.remdev.launch.cause.tool.not.found=The IDE to be updated was not found on the host. Try again to install the new IDE.
+ssh.remdev.launch.cause.tool.running=The IDE is running on the host. Stop it, then try again.
+ssh.remdev.launch.cause.tool.running.named={0} is running on the host. Stop it, then try again.
+ssh.remdev.launch.cause.channel.busy=The host cannot update the IDE because the user does not have write permission for the IDE installation directory. Check the directory permissions and try again.
+ssh.remdev.launch.cause.channel.busy.other.status=The IDE installation on the host cannot be updated. The host reports the status {0}.
+ssh.remdev.launch.cause.managed.by.host.provisioning=Host provisioning controls the IDE installations on this host. Ask the administrator of the host to update the IDE.
+ssh.remdev.launch.cause.cancelled=The operation was cancelled on the host. Try again. If the problem persists, please report it in <a href="{0}">YouTrack</a> and attach logs.
+ssh.remdev.launch.cause.launch.timeout=The IDE process did not start in time. Try again. If the problem persists, report it in <a href="{0}">YouTrack</a> and attach logs.
+ssh.remdev.launch.cause.process.exited=The IDE process exited before it was ready. Try again. If the problem persists, report it in <a href="{0}">YouTrack</a> and attach logs.
+ssh.remdev.launch.cause.process.failed=The IDE process did not start. Try again. If the problem persists, report it in <a href="{0}">YouTrack</a> and attach logs.
+ssh.remdev.launch.cause.stop.timeout=The running IDE did not stop in time. Stop it on the host, then try again.
+ssh.remdev.launch.cause.blocking.processes=Couldn''t stop processes with PIDs {0}

@@ -1,0 +1,5 @@
+<html>
+<body>
+Sends the error at the caret to an agent prompt as a fix request, with the context of the current editor location.
+</body>
+</html>

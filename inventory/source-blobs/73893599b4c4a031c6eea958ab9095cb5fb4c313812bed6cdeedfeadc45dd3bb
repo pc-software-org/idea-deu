@@ -1,0 +1,6 @@
+generation.debug.login.missing=Debug simulation: {0} is not signed in
+generation.debug.credits.missing=Debug simulation: {0} has no credits
+options.model.junie_lite=Junie Lite
+options.model.luna=Luna
+options.model.haiku=Claude Haiku
+options.model.default=Default configuration

@@ -1,0 +1,3 @@
+browser.callback.page.title=Sign-in
+browser.callback.page.answered=The sign-in page sent its answer to the agent. Close this page and go back to the IDE.
+browser.callback.page.failed=The sign-in did not finish. Go back to the IDE and try again.
